@@ -3,3 +3,40 @@
 /* Pastel editorial palette */
 :root{--paper:#fcf9f2;--blue:#c4dcf2;--accent:#496c91;--line:#d5dce5}
 .hero{background:#dceafa;padding:55px 5%;margin-top:24px;border-radius:4px;gap:6%}figure{isolation:isolate}figure:before{background:#f8edb9}.button{background:#f8edb9;border-color:#e7dba3}.outline{background:transparent;border-color:#829bb5}.projects article:first-child{background:#fbeef2}.projects article:nth-child(2){background:#fff8dd}.project-art{background:#f3d5df;color:#80516a}.project-art.golf{background:#f8edb9;color:#78662f}.personal{background:#dce9d7}.entry{border-top-color:#c6bddc}#experience{background:#e9e2f5;padding:45px 4%;margin-top:30px}.contact{background:#c4dcf2}.tags span{background:#fffaf3}.nav{border-bottom-color:#a9c7df}@media(max-width:700px){.hero{padding:30px 5%}#experience{padding:30px 5%}}
+
+/* Pastel color update */
+body {
+    background: #fcf9f2 !important;
+}
+
+.hero {
+    background: #dceafa !important;
+    padding: 40px 5%;
+}
+
+.projects article:first-child,
+.projects article:first-child .project-art {
+    background: #f3d5df !important;
+}
+
+.projects article:nth-child(2),
+.projects article:nth-child(2) .project-art {
+    background: #f8edb9 !important;
+}
+
+#experience {
+    background: #e9e2f5 !important;
+    padding: 40px 4%;
+}
+
+.personal {
+    background: #dce9d7 !important;
+}
+
+.contact {
+    background: #c4dcf2 !important;
+}
+
+figure img {
+    object-position: 46% 100% !important;
+}
